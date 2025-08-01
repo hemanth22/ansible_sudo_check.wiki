@@ -2,7 +2,7 @@ Welcome to the ansible_sudo_check wiki!
 
 ### Ansible test logs
 
-```
+```logs
 2025-08-01T02:06:11.1957443Z Current runner version: '2.327.1'
 2025-08-01T02:06:11.1993101Z ##[group]Runner Image Provisioner
 2025-08-01T02:06:11.1994334Z Hosted Compute Agent
@@ -748,5 +748,4 @@ Welcome to the ansible_sudo_check wiki!
 2025-08-01T02:06:51.5924894Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
 2025-08-01T02:06:51.5958477Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
 2025-08-01T02:06:51.6301276Z Cleaning up orphan processes
-
 ```
